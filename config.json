@@ -1,0 +1,36 @@
+{
+  "company_name": "NATURA SPORT",
+  "city": "Włocławek",
+  "audience": "osoby planujące budowę domu jednorodzinnego, inwestorzy szukający opieki nad przebiegiem budowy oraz klienci kupujący materiały budowlane",
+  "tone": "fachowy, prosty, spokojny i pomocny. Wyjaśniaj decyzje budowlane na konkretnych przykładach, bez straszenia i obiecywania oszczędności bez wyceny.",
+  "services": [
+    "kompleksowa opieka nad przebiegiem budowy domu jednorodzinnego",
+    "wsparcie w planowaniu etapów budowy i zamówień materiałów",
+    "dobór bloczków Ytong do ścian zewnętrznych w technologii jednowarstwowej",
+    "dobór materiałów do ścian działowych i przegród o podwyższonej izolacyjności akustycznej",
+    "przygotowanie zestawień ilościowych i wycen materiałów na podstawie projektu",
+    "sprzedaż bloczków Ytong i pozostałych materiałów budowlanych"
+  ],
+  "customer_questions": [
+    "Ile kosztują materiały na ściany domu jednorodzinnego z bloczków Ytong?",
+    "Co obejmuje kompleksowa opieka NATURA SPORT nad budową domu?",
+    "Czym różni się ściana jednowarstwowa od ściany z dodatkowym ociepleniem?",
+    "Jak dobrać grubość i rodzaj bloczka Ytong do ściany zewnętrznej?",
+    "Kiedy ściana z bloczków Ytong może spełnić wymagania cieplne bez dodatkowego ocieplenia?",
+    "Ile bloczków zamówić i jak uwzględnić okna, drzwi oraz zapas na docinki?",
+    "Jaki materiał wybrać na ścianę działową między sypialnią a łazienką?",
+    "Jak ograniczyć przenoszenie hałasu między pokojami przy wyborze ścian działowych?",
+    "Co poza bloczkami trzeba uwzględnić w wycenie ścian, np. zaprawę, nadproża i elementy systemowe?",
+    "Jak zaplanować dostawy materiałów, żeby ekipa miała czym pracować na każdym etapie?",
+    "Na co zwrócić uwagę przy nadprożach, wieńcach i ościeżach w ścianie jednowarstwowej?",
+    "Jakie dokumenty przesłać, żeby NATURA SPORT mogła przygotować wycenę materiałów z projektu?"
+  ],
+  "news_queries": [
+    "Ytong ściany jednowarstwowe nowe produkty poradniki wykonawcze Polska",
+    "beton komórkowy ceny materiałów budowlanych budowa domu jednorodzinnego Polska",
+    "warunki techniczne izolacyjność cieplna ściany zewnętrzne dom jednorodzinny Polska",
+    "izolacyjność akustyczna ścian działowych dom jednorodzinny poradnik"
+  ],
+  "cta": "Podeślij nam projekt lub rzuty domu. Pomożemy dobrać materiały, przygotować wycenę i ustalić, jak możemy wesprzeć Cię podczas budowy.",
+  "groq_model": "openai/gpt-oss-120b"
+}
