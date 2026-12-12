@@ -220,5 +220,16 @@
     "image": "images/2026-12-10-0e758b08.jpg",
     "trend_note": "Nie użyto żadnego trendu, post opiera się na ponadczasowych zasadach budownictwa.",
     "source_urls": []
+  },
+  {
+    "id": "2026-12-12-3e871f19",
+    "date": "2026-12-12",
+    "question": "Kiedy ściana z bloczków Ytong może spełnić wymagania cieplne bez dodatkowego ocieplenia?",
+    "title": "Ytong jednowarstwowy a wymogi cieplne",
+    "post": "Bloczki Ytong w technologii jednowarstwowej mogą spełniać wymagania cieplne U‑value ≤ 0.30 W/m²K bez dodatkowego ocieplenia, pod warunkiem że ich grubość wynosi przynajmniej 30 cm, a konstrukcja jest szczelnie połączona i wyposażona w izolację termiczną mostków cieplnych (np. taśmy uszczelniające). Ważny jest także dobór odpowiedniej klasy wytrzymałości (np. YTONG B‑15) oraz zapewnienie ciągłości warstwy powietrznej. Przy spełnieniu tych warunków ściana jednowarstwowa zapewnia wymaganą izolację termiczną i jednocześnie zachowuje lekkość i łatwość montażu. Jeśli planujesz dom i chcesz sprawdzić, czy Twoja ściana spełni normy, wyślij nam projekt lub rzuty domu – przygotujemy szczegółową wycenę i doradzimy, jak najlepiej wesprzeć Cię w budowie. #budowa #Ytong #izolacja #dom",
+    "image_prompt": "A realistic 4:3 photo of a partially built house wall made of Ytong blocks, showing a clear view of the block surface and a modern high-resolution security camera mounted on a tripod pointing at the wall, daylight, construction site background, no text or logos, realistic lighting and shadows.",
+    "image": "images/2026-12-12-3e871f19.jpg",
+    "trend_note": "Nie użyto żadnego trendu, post opiera się na ponadczasowych zasadach budownictwa.",
+    "source_urls": []
   }
 ]
