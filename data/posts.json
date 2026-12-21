@@ -264,5 +264,16 @@
     "image": "images/2026-12-18-64065453.jpg",
     "trend_note": "Nie użyto trendu, post opiera się na ponadczasowych poradach.",
     "source_urls": []
+  },
+  {
+    "id": "2026-12-21-b751c37f",
+    "date": "2026-12-21",
+    "question": "Jak zaplanować dostawy materiałów, żeby ekipa miała czym pracować na każdym etapie?",
+    "title": "Planowanie dostaw materiałów na budowie",
+    "post": "Planowanie dostaw to klucz do płynnej budowy. Najpierw podziel projekt na główne etapy: fundamenty, ściany zewnętrzne, strop, instalacje i wykończenia. Dla każdego etapu określ listę niezbędnych materiałów i ich ilość. Ustal terminy dostaw tak, aby materiały pojawiały się tuż przed rozpoczęciem prac, np. bloczki Ytong na ściany zewnętrzne zamów na 2‑3 dni przed ich wznoszeniem. Zadbaj o magazynowanie – wydziel miejsce na placu, zabezpiecz przed wilgocią i oznacz palety. Regularne spotkania z dostawcą pozwalają na szybkie korekty w razie opóźnień. Dzięki takiej „kaskadowej” logistyce ekipa nie przestaje pracować, a Ty masz kontrolę nad kosztami i terminami. Podeślij nam projekt lub rzuty domu – pomożemy dobrać terminy dostaw i przygotować wycenę. #budowanadom #planowaniedostaw #Ytong #NaturaSport",
+    "image_prompt": "A realistic 4:3 photograph of a construction site with a team of workers, neatly stacked pallets of Ytong blocks, a modern security camera mounted on a scaffold, bright daylight, clean organization, no text or logos, high detail, professional aesthetic.",
+    "image": "images/2026-12-21-b751c37f.jpg",
+    "trend_note": "Użyto ponadczasowego tematu planowania logistycznego, nie odwołując się do bieżących trendów.",
+    "source_urls": []
   }
 ]
