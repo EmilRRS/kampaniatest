@@ -275,5 +275,16 @@
     "image": "images/2026-12-21-b751c37f.jpg",
     "trend_note": "Użyto ponadczasowego tematu planowania logistycznego, nie odwołując się do bieżących trendów.",
     "source_urls": []
+  },
+  {
+    "id": "2026-12-23-6166d921",
+    "date": "2026-12-23",
+    "question": "Jak dobrać grubość i rodzaj bloczka Ytong do ściany zewnętrznej?",
+    "title": "Dobór bloczków Ytong do ściany zewnętrznej",
+    "post": "Jak dobrać grubość i rodzaj bloczka Ytong do ściany zewnętrznej? Przede wszystkim określ wymagania cieplne i nośne. Dla klimatu Polski przy współczynniku U ≤0,30 W/m²K zaleca się bloczki jednowarstwowe 24 cm – zapewniają wystarczającą izolację przy standardowej warstwie tynku. Gdy projekt wymaga wyższej efektywności (np. dom pasywny) wybierz bloczki 30 cm lub połącz je z dodatkową warstwą izolacji zewnętrznej. Jeśli planujesz duże obciążenia (np. podparcie stropu), postaw na bloczki o podwyższonej wytrzymałości (seria M) i grubość co najmniej 24 cm. Pamiętaj o dopasowaniu klasy ogniowej do wymogów przepisów oraz o prawidłowym zaprawianiu – grubość spoiny 10 mm zapewnia szczelność i trwałość. Masz projekt? Prześlij go do nas, a przygotujemy szczegółową wycenę i doradzimy, jak najlepiej zrealizować budowę z Ytongiem. #Ytong #BudowaDomu #IzolacjaTermiczna #NaturaSport",
+    "image_prompt": "A realistic construction scene showing a partially built single-family house exterior wall made of Ytong concrete blocks, with visible block dimensions and a modern professional camera mounted on a tripod pointing at the wall, daylight, 4:3 aspect ratio, high detail, no text or logos",
+    "image": "images/2026-12-23-6166d921.jpg",
+    "trend_note": "Nie użyto żadnego trendu – post opiera się na ponadczasowych wytycznych technicznych.",
+    "source_urls": []
   }
 ]
