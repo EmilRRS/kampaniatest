@@ -308,5 +308,16 @@
     "image": "images/2026-12-28-939a4f77.jpg",
     "trend_note": "Nie użyto żadnego trendu, post opiera się na ponadczasowych poradach.",
     "source_urls": []
+  },
+  {
+    "id": "2026-12-30-2c6631d0",
+    "date": "2026-12-30",
+    "question": "Czym różni się ściana jednowarstwowa od ściany z dodatkowym ociepleniem?",
+    "title": "Jednowarstwowa vs. z dodatkowym ociepleniem – co wybrać?",
+    "post": "Ściana jednowarstwowa z bloczków Ytong to konstrukcja, w której izolację termiczną zapewnia sam materiał – porowata struktura bloczka ma współczynnik λ≈0,11 W/(m·K). Nie wymaga dodatkowej warstwy izolacji, co upraszcza wykonanie i ogranicza koszty robocizny. Ściana z dodatkowym ociepleniem ma dwie warstwy: bloczki Ytong jako nośnik i zewnętrzną warstwę izolacji (np. styropian, wełna mineralna). Dzięki temu uzyskuje się niższy współczynnik U, lepszą ochronę przed mostkami termicznymi i większą elastyczność przy wyborze grubości izolacji. W praktyce jednowarstwowa sprawdza się w domach o niskim zapotrzebowaniu energetycznym lub w projektach, gdzie priorytetem jest szybka budowa; dodatkowe ocieplenie wybieramy, gdy zależy nam na maksymalnej efektywności cieplnej i spełnieniu wyższych wymogów izolacyjnych. 📐🛠️\n\nPodeślij nam projekt lub rzuty domu – pomożemy dobrać optymalne rozwiązanie, przygotujemy wycenę i wskażemy, jak możemy wesprzeć Cię w trakcie budowy. #budowa #Ytong #izolacja #NaturaSport",
+    "image_prompt": "A realistic 4:3 illustration of a residential building wall cross-section, showing on the left a single-layer Ytong block wall and on the right a Ytong block wall with external insulation panel, with a professional CCTV camera mounted on a tripod observing the wall, high detail, natural lighting, no text or logos.",
+    "image": "images/2026-12-30-2c6631d0.jpg",
+    "trend_note": "Nie użyto aktualnych trendów, post opiera się na ponadczasowej wiedzy o budowie.",
+    "source_urls": []
   }
 ]
