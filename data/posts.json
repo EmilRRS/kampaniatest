@@ -319,5 +319,16 @@
     "image": "images/2026-12-30-2c6631d0.jpg",
     "trend_note": "Nie użyto aktualnych trendów, post opiera się na ponadczasowej wiedzy o budowie.",
     "source_urls": []
+  },
+  {
+    "id": "2027-01-01-5b2c601d",
+    "date": "2027-01-01",
+    "question": "Ile bloczków zamówić i jak uwzględnić okna, drzwi oraz zapas na docinki?",
+    "title": "Ile bloczków Ytong zamówić? Praktyczny kalkulator",
+    "post": "Planujesz budowę domu jednorodzinnego i nie wiesz, ile bloczków Ytong zamówić? Oto prosty sposób: najpierw oblicz powierzchnię ścian zewnętrznych – długość × wysokość, a następnie pomnóż przez współczynnik zużycia 0,55 m³ / m² (standardowy przy jednowarstwowej technologii). Od tej wartości odejmij otwory okienne i drzwiowe (ok. 1,5 m³ na każde 2 m² okna i 2 m³ na drzwi) oraz dodaj 5‑10 % zapasu na docinki i ewentualne uszkodzenia. Przykład: dom o obwodzie 40 m i wysokości 2,8 m → 112 m² ścian, co daje ok. 62 m³ bloczków ≈ 12 000 sztuk. Po odliczeniu otworów i dodaniu zapasu zamów około 11 500 sztuk. Masz projekt? Prześlij go, a przygotujemy szczegółową wycenę i doradzimy, jak sprawnie zorganizować dostawy. #budowa #Ytong #materiałybudowlane #NaturaSport",
+    "image_prompt": "A realistic 4:3 photograph of a construction site interior showing a neatly stacked pile of Ytong aerated concrete blocks on a wooden platform, a modern DSLR camera on a tripod positioned beside the blocks, a tablet displaying house plans, natural daylight, high detail, no text or logos",
+    "image": "images/2027-01-01-5b2c601d.jpg",
+    "trend_note": "Nie użyto żadnego trendu – post opiera się na ponadczasowej metodzie kalkulacji potrzebnych bloczków",
+    "source_urls": []
   }
 ]
